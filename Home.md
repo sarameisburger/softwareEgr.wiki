@@ -1,6 +1,5 @@
-#Welcome to the softwareEgr wiki!
-######Elise Sunderland, Sara Meisburger, Daniel Hollowell
 #Team Charter
+######Elise Sunderland, Sara Meisburger, Daniel Hollowell
 
 ##Mission
 To successfully visualize medium sized data in an aesthetically pleasing way.
