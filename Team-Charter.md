@@ -1,4 +1,3 @@
-#Team Charter
 ######Elise Sunderland, Sara Meisburger, Daniel Hollowell
 
 ##Mission
