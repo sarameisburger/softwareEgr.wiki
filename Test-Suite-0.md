@@ -17,8 +17,8 @@ Unzip the downloaded file and move it to a location of your choice. This locatio
 ###Precondition: The computer is turned on and has an up to date version of the Google Chrome Browser installed. 
 
 ###Steps:
-1 Go to the file location ~ or where the extracted files from github were put.
-2 Open index.html with Google Chrome. The browser should then display a graph looking like the one below and you should be able to have your cursor hover over each Bar to see a summary of that bar’s data.
+1Go to the file location ~ or where the extracted files from github were put.
+2Open index.html with Google Chrome. The browser should then display a graph looking like the one below and you should be able to have your cursor hover over each Bar to see a summary of that bar’s data.
 
 
 ###PostCondition: The browser displays a bar graph with 9 columns, country names, axis labels, a title, and you can put your cursor over each individual bar to get more information.
