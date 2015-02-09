@@ -2,8 +2,8 @@
 ###Daniel Hollowell, Sara Meisburger, Elise Sunderland
 
 ###Setup Information
-Go to team H2’s github repository [softwareEgr](https://github.com/sarameisburger/softwareEgr)
-Click on the “Download zip” button in the bottom right of the screen to download the code.
+*Go to team H2’s github repository [softwareEgr](https://github.com/sarameisburger/softwareEgr)
+*Click on the “Download zip” button in the bottom right of the screen to download the code.
 Unzip the downloaded file and move it to a location of your choice. This location will be referred to as ~.
 
 ###Test Case Number:H-2-00
@@ -17,10 +17,11 @@ Unzip the downloaded file and move it to a location of your choice. This locatio
 ###Precondition: The computer is turned on and has an up to date version of the Google Chrome Browser installed. 
 
 ###Steps:
-1Go to the file location ~ or where the extracted files from github were put.
-2Open index.html with Google Chrome. The browser should then display a graph looking like the one below and you should be able to have your cursor hover over each Bar to see a summary of that bar’s data.
+*Go to the file location ~ or where the extracted files from github were put.
+*Open index.html with Google Chrome. The browser should then display a graph looking like the one below and you should be able to have your cursor hover over each Bar to see a summary of that bar’s data.
 
 
-###PostCondition: The browser displays a bar graph with 9 columns, country names, axis labels, a title, and you can put your cursor over each individual bar to get more information.
+###PostCondition: 
+The browser displays a bar graph with 9 columns, country names, axis labels, a title, and you can put your cursor over each individual bar to get more information.
 
 ---
