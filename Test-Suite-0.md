@@ -1,4 +1,4 @@
-#Youtube View Count by Country
+#YouTube View Count by Country
 ###Daniel Hollowell, Sara Meisburger, Elise Sunderland
 
 **Setup Information**
