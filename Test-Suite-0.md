@@ -27,7 +27,7 @@ The computer is turned on and has an up to date version of the Google Chrome Bro
 1. Go to the file location ~ or where the extracted files from github were put.
 1. Open index.html with Google Chrome. The browser should then display a graph looking like the one below and you should be able to have your cursor hover over each Bar to see a summary of that bar’s data.
 
-[Click here to see a sample result of this test suite](file:///C:/Users/Elise/Downloads/TestSessionSuite0/images/image00.png)
+![A sample result of this test suite](file:///C:/Users/Elise/Downloads/TestSessionSuite0/images/image00.png)
 
 **PostCondition:** 
 The browser displays a bar graph with 9 columns, country names, axis labels, a title, and you can put your cursor over each individual bar to get more information.
