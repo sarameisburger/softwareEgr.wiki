@@ -25,7 +25,7 @@ The computer is turned on and has an up to date version of the Google Chrome Bro
 **Steps:**
 
 1. Go to the file location ~ or where the extracted files from github were put.
-1. Open index.html with Google Chrome. The browser should then display a graph looking like the one below and you should be able to have your cursor hover over each Bar to see a summary of that bar’s data.
+1. Open index.html with Google Chrome. The browser should then display a graph looking similar to the one below. You also should be able to have your cursor hover over each Bar to see a summary of that bar’s data.
 
 ![A sample result of this test suite](http://36.media.tumblr.com/5974d53b5a46ab9212299a53a902ae35/tumblr_njiths60du1qis4smo1_500.png)
 
