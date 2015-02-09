@@ -1,3 +1,3 @@
 Welcome to the softwareEgr wiki!
 
-*See the sidebar for more information, including our Test Suites and Team Charter*
+*See our "Pages" tab for more information, including our Test Suites and Team Charter*
