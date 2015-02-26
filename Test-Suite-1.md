@@ -53,4 +53,5 @@ The computer is on, has a current version of Google Chrome, and is logged into a
 **Post Condition:**
 
 The webpage displays a bar graph with the correct data from our Fusion Table.
+
 ---
