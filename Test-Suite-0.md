@@ -8,7 +8,7 @@
 Unzip the downloaded file and move it to a location of your choice. This location will be referred to as ~.
 
 **Test Case Number:**
-H-2-00
+H2-0-00
 
 **Author:** 
 Daniel Hollowell
