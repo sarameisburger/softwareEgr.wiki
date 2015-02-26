@@ -4,13 +4,15 @@ YouTube Views Visualizer
 Daniel Hollowell, Sara Meisburger, Elise Sunderland
 
 **Setup Information:**
+
 1. Go to team H2's github repository [softwareEgr](https://github.com/sarameisburger/softwareEgr)
 1. Click on the "Download zip" button in the bottom right of the screen to download the code.
-Unzip the file and move it to a location of your choice (now referred to as ~).
+1. Unzip the file and move it to a location of your choice (now referred to as ~).
 
 ###Tests
 
 **Test Case Number:**
+
 H2-1-00
 
 **Author:**
@@ -27,10 +29,12 @@ The computer is on, has a current version of Google Chrome installed, and is log
 1. Open the URL for [Our Fusion Table](https://www.google.com/fusiontables/data?docid=1vL2S3JNNUBZz42mYyHlyr-2thU2hhLBoa62WkCYa#rows:id=1)
 
 **Post Condition:**
+
 The browser displays a Google Fusion Table with data inserted for the 10 countries we are gathering
 data for. 
 
 **Test Case Number:** 
+
 H2-1-01
 
 **Author:**
@@ -47,5 +51,6 @@ The computer is on, has a current version of Google Chrome, and is logged into a
 1. Open index.html from ~ in Google Chrome.
 
 **Post Condition:**
+
 The webpage displays a bar graph with the correct data from our Fusion Table.
 ---
