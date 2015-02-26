@@ -1,8 +1,51 @@
-## Test Session 1
-
 ### Product Name: 
 YouTube Views Visualizer
 ### Team Members: 
 Daniel Hollowell, Sara Meisburger, Elise Sunderland
 
 **Setup Information**
+1. Go to team H2's github repository [softwareEgr](https://github.com/sarameisburger/softwareEgr)
+1. Click on the "Download zip" button in the bottom right of the screen to download the code.
+Unzip the file and move it to a location of your choice (now referred to as ~).
+
+###Tests
+
+**Test Case Number:**
+H2-1-00
+
+**Author:**
+Elise Sunderland
+
+**Purpose:**
+To prove that there is public access to our Google Fusion Table, and that the data shows up.
+
+**Precondition:**
+The computer is on, has a current version of Google Chrome installed, and is logged into an active Google Account.
+
+**Steps:**
+
+1. Open the URL for [Our Fusion Table](https://www.google.com/fusiontables/data?docid=1vL2S3JNNUBZz42mYyHlyr-2thU2hhLBoa62WkCYa#rows:id=1)
+
+**Post Condition:**
+The browser displays a Google Fusion Table with data inserted for the 10 countries we are gathering
+data for. 
+
+**Test Case Number:** 
+H2-1-01
+
+**Author:**
+Elise Sunderland
+
+**Purpose:**
+To be able to grab data from a Fusion Table and display a bar graph of the data on a webpage.
+
+**Precondition:**
+The computer is on, has a current version of Google Chrome, and is logged into an active Google Account.
+
+**Steps:**
+
+1. Open index.html from ~ in Google Chrome.
+
+**Post Condition:**
+The webpage displays a bar graph with the correct data from our Fusion Table.
+---
