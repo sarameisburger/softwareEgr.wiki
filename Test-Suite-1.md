@@ -41,18 +41,18 @@ H2-1-01
 Elise Sunderland
 
 **Purpose:**
-To be able to grab data from a Fusion Table and display a bar graph of the data on a webpage.
+To grab data from a fusion table and to not have the data hard coded into the javascript.
 
 **Precondition:**
-The computer is on, has a current version of Google Chrome, and is logged into an active Google Account.
+The computer is on, connected to the internet, has a current version of Google Chrome, and is logged into an active Google Account.
 
 **Steps:**
 
-1. Open index.html from ~ in Google Chrome.
+1. Open index.html from ~ using a current version of Google Chrome.
 
 **Post Condition:**
 
-The webpage displays a bar graph with the correct data from our Fusion Table.
+The webpage displays a bar graph with data from the fusion table in test H2-1-00.
 
 **Test Case Number:** 
 
@@ -62,7 +62,7 @@ H2-1-02
 Elise Sunderland
 
 **Purpose:**
-To show that we are able to place buttons on our webpage that have implemented functions
+To show that we are able to place buttons on our webpage that have functionality.
 
 **Precondition:**
 The computer is on, has a current version of Google Chrome, and is logged into an active Google Account.
@@ -74,6 +74,5 @@ The computer is on, has a current version of Google Chrome, and is logged into a
 
 **Post Condition:**
 
-The webpage displays a bar graph with the correct data from the table as before, and pressing the 'next video' or 'previous video' buttons will give an alert on the page.
-
+The webpage displays a bar graph with the correct data from the table as before and two buttons on the top of the page labeled "Previous Video" and "Next Video". When the buttons are pressed an alert appears on the screen saying what the button will do after further implementation.
 ---
