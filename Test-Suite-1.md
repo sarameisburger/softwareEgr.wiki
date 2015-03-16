@@ -26,7 +26,7 @@ The computer is on, connected to the internet, has a current version of Google C
 
 **Steps:**
 
-1. Open the URL for [Our Fusion Table](https://www.google.com/fusiontables/data?docid=1vL2S3JNNUBZz42mYyHlyr-2thU2hhLBoa62WkCYa#rows:id=1): https://www.google.com/fusiontables/data?docid=1vL2S3JNNUBZz42mYyHlyr-2thU2hhLBoa62WkCYa#rows:id=1
+1. Open the URL for Our Fusion Table: https://www.google.com/fusiontables/data?docid=1vL2S3JNNUBZz42mYyHlyr-2thU2hhLBoa62WkCYa#rows:id=1
 
 **Post Condition:**
 
@@ -41,7 +41,7 @@ H2-1-01
 Elise Sunderland
 
 **Purpose:**
-To grab data from a fusion table and to not have the data hard coded into the javascript.
+To grab data from a fusion table and to not have the data hard coded into the JavaScript.
 
 **Precondition:**
 The computer is on, connected to the internet, has a current version of Google Chrome, and is logged into an active Google Account.
@@ -75,4 +75,5 @@ The computer is on, has a current version of Google Chrome, and is logged into a
 **Post Condition:**
 
 The webpage displays a bar graph with the correct data from the table as before and two buttons on the top of the page labeled "Previous Video" and "Next Video". When the buttons are pressed an alert appears on the screen saying what the button will do after further implementation.
+
 ---
