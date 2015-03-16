@@ -22,16 +22,16 @@ Elise Sunderland
 To prove that there is public access to our Google Fusion Table, and that the data shows up.
 
 **Precondition:**
-The computer is on, has a current version of Google Chrome installed, and is logged into an active Google Account.
+The computer is on, connected to the internet, has a current version of Google Chrome installed, and is logged into an active Google Account.
 
 **Steps:**
 
-1. Open the URL for [Our Fusion Table](https://www.google.com/fusiontables/data?docid=1vL2S3JNNUBZz42mYyHlyr-2thU2hhLBoa62WkCYa#rows:id=1)
+1. Open the URL for [Our Fusion Table](https://www.google.com/fusiontables/data?docid=1vL2S3JNNUBZz42mYyHlyr-2thU2hhLBoa62WkCYa#rows:id=1): https://www.google.com/fusiontables/data?docid=1vL2S3JNNUBZz42mYyHlyr-2thU2hhLBoa62WkCYa#rows:id=1
 
 **Post Condition:**
 
 The browser displays a Google Fusion Table with data inserted for the 10 countries we are gathering
-data for. 
+data for (United States, Australia, India, Brazil, South Africa, Japan, United Kingdom, South Korea, Germany and Egypt). 
 
 **Test Case Number:** 
 
