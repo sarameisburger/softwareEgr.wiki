@@ -54,4 +54,26 @@ The computer is on, has a current version of Google Chrome, and is logged into a
 
 The webpage displays a bar graph with the correct data from our Fusion Table.
 
+**Test Case Number:** 
+
+H2-1-02
+
+**Author:**
+Elise Sunderland
+
+**Purpose:**
+To show that we are able to place buttons on our webpage that have implemented functions
+
+**Precondition:**
+The computer is on, has a current version of Google Chrome, and is logged into an active Google Account.
+
+**Steps:**
+
+1. Open index.html from ~ in Google Chrome.
+1. Press either the 'Next Video' or 'Previous Video' button on the top of the page.
+
+**Post Condition:**
+
+The webpage displays a bar graph with the correct data from the table as before, and pressing the 'next video' or 'previous video' buttons will give an alert on the page.
+
 ---
