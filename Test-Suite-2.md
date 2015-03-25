@@ -26,9 +26,7 @@ The computer is on, connected to the internet, has a current version of Google C
 
 **Steps:**
 
-1. Download and unzip the file from the GitHub page: https://github.com/sarameisburger/softwareEgr
-
-2. Double-click the index.html file.
+1. Select the index.html file, double-click.
 
 **Post Condition:**
 
