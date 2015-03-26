@@ -1,5 +1,5 @@
 ### Product Name: 
-YouTube Views Visualizer
+YouTube Showdown Visualizer
 ### Team Members: 
 Daniel Hollowell, Sara Meisburger, Elise Sunderland
 
@@ -30,4 +30,4 @@ The computer is on, connected to the internet, has a current version of Google C
 
 **Post Condition:**
 
-The browser displays a page with 5 clickable buttons and a horizontal bar graph centered and near the bottom. 
+The browser displays a page with 5 clickable buttons and a horizontal bar graph centered and near the bottom. This will translate to the bar graphs to display likes and dislikes for a particular video.
