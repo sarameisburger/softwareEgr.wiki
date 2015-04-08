@@ -1,5 +1,5 @@
 ### Product Name: 
-YouTube Smackdown Visualizer
+YouTube Voting Visualizer: Celebrity Smackdown
 ### Team Members: 
 Daniel Hollowell, Sara Meisburger, Elise Sunderland
 
