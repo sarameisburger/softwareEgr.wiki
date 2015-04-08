@@ -1,5 +1,5 @@
 ### Product Name: 
-YouTube Showdown Visualizer
+YouTube Smackdown Visualizer
 ### Team Members: 
 Daniel Hollowell, Sara Meisburger, Elise Sunderland
 
