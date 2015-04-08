@@ -32,7 +32,7 @@ The computer is on, connected to the internet, has a current version of Google C
 
 The browser displays a "Celebrity Smackdown" headline with 10 clickable buttons on both the left and right side. There is also a horizontal, stacked, bar graph (not necessarily centered) between the buttons. The bar graph should display the number of likes and dislikes for Justin Bieber: Baby and Taylor Swift: Shake it Off. A winner of the showdown is displayed at the bottom.
 
-NOTE: The HTML was not formatted based on percentages due to time constraints, so you may have to zoom out in order for the graph to not cutoff some of the right hand buttons.
+NOTE: The HTML was not formatted based on percentages due to time constraints (because we had to change the basis of our entire project), so you may have to zoom out in order for the graph to not cutoff some of the right hand buttons.
 
 
 
