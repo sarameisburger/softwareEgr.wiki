@@ -30,6 +30,11 @@ The computer is on, connected to the internet, has a current version of Google C
 
 **Post Condition:**
 
-The browser displays a page with 10 clickable buttons on each side of the page and a horizontal bar graph centered and near the bottom. This will translate to the bar graphs to display likes and dislikes for particular videos.
+The browser displays a "Celebrity Smackdown" headline with 10 clickable buttons on both the left and right side. There is also a horizontal, stacked, bar graph (not necessarily centered) between the buttons. The bar graph should display the number of likes and dislikes for Justin Bieber: Baby and Taylor Swift: Shake it Off. A winner of the showdown is displayed at the bottom.
 
 NOTE: The HTML was not formatted based on percentages due to time constraints, so you may have to zoom out in order for the graph to not cutoff some of the right hand buttons.
+
+
+
+
+ 
