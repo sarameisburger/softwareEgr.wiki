@@ -19,15 +19,17 @@ H2-2-00
 Sara Meisburger
 
 **Purpose:**
-To display multiple clickable buttons and a horizontal bar graph.
+To display multiple clickable buttons and a horizontal stacked bar graph.
 
 **Precondition:**
 The computer is on, connected to the internet, has a current version of Google Chrome installed, and is logged into an active Google Account.
 
 **Steps:**
 
-1. Select the index.html file, double-click.
+1. Select the index.html file in ~, double-click.
 
 **Post Condition:**
 
-The browser displays a page with 5 clickable buttons and a horizontal bar graph centered and near the bottom. This will translate to the bar graphs to display likes and dislikes for a particular video.
+The browser displays a page with 10 clickable buttons on each side of the page and a horizontal bar graph centered and near the bottom. This will translate to the bar graphs to display likes and dislikes for particular videos.
+
+NOTE: The HTML was not formatted based on percentages due to time constraints, so you may have to zoom out in order for the graph to not cutoff some of the right hand buttons.
