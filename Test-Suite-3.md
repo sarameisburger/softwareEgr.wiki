@@ -16,18 +16,20 @@ Daniel Hollowell, Sara Meisburger, Elise Sunderland
 H2-3-00
 
 **Author:**
-TBA
+Elise Sunderland
 
 **Purpose:**
-To display blah blah blah whatever e want this test suite to do
+To display the final prototype of our application.
 
 **Precondition:**
-The computer is on, connected to the internet, has a current version of Google Chrome installed, and is logged into an active Google Account.
+The computer is on, connected to the internet and has a current version of Google Chrome installed.
 
 **Steps:**
 
 1. Select the index.html file in ~, double-click.
+1. Select a video from the right and left hand side of the page to put them in a showdown.
 
 **Post Condition:**
 
-The browser displays a ... etc. etc.
+The browser displays a webpage with a 'YouTube: Celebrity Smackdown' header and two photos in the center of the page representing the videos "in the ring". There will be a horizontal, stacked bar graph displayed below the two photos indicating number of likes and dislikes. The winner of the showdown is declared at the bottom of the page.
+
