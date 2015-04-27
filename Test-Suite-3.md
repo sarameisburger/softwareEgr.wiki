@@ -27,11 +27,13 @@ The computer is on, connected to the internet and has a current version of Googl
 **Steps:**
 
 1. Select the index.html file in ~, double-click.
-1. Select two checkboxes corresponding to two YouTube videos.
+1. Select any two checkboxes corresponding to two YouTube videos.
 
 **Post Condition:**
 
 The browser displays a webpage with a 'YouTube Voting Visualizer: Celebrity Smackdown' header and a horizontal stacked bar chart displaying the likes and dislikes for each of the two videos. The winner of the showdown is declared at the bottom of the page. Below is an example executed page where the music video "Baby" is the winner. 
+
+Note: You are only allowed to select two videos at one time, in order to change video selection you must first unselect one or more videos. 
 
 ![](http://i.imgur.com/rnHTxAB.png)
 ![](http://i.imgur.com/lAmh9IZ.png)
