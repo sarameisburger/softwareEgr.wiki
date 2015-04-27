@@ -31,7 +31,7 @@ The computer is on, connected to the internet and has a current version of Googl
 
 **Post Condition:**
 
-The browser displays a webpage with a 'YouTube: Celebrity Smackdown' header and a horizontal stacked bar chart displaying the likes and dislikes for each of the two videos. The winner of the showdown is declared at the bottom of the page.
+The browser displays a webpage with a 'YouTube Voting Visualizer: Celebrity Smackdown' header and a horizontal stacked bar chart displaying the likes and dislikes for each of the two videos. The winner of the showdown is declared at the bottom of the page. Below is an example executed page where the music video "Baby" is the winner. 
 
-![](http://i.imgur.com/9Max8ao.png)
+![](http://i.imgur.com/rnHTxAB.png)
 ![](http://i.imgur.com/lAmh9IZ.png)
