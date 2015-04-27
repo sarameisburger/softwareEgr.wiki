@@ -33,3 +33,4 @@ The computer is on, connected to the internet and has a current version of Googl
 
 The browser displays a webpage with a 'YouTube: Celebrity Smackdown' header and a horizontal stacked bar chart displaying the likes and dislikes for each of the two videos. The winner of the showdown is declared at the bottom of the page.
 
+![](http://i.imgur.com/9Max8ao.png)
