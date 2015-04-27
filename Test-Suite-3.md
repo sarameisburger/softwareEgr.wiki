@@ -5,7 +5,7 @@ Daniel Hollowell, Sara Meisburger, Elise Sunderland
 
 **Setup Information:**
 
-1. Go to team H2's github repository [softwareEgr](https://github.com/sarameisburger/softwareEgr)
+1. Go to team H2's github repository [softwareEgr](https://github.com/sarameisburger/softwareEgr/tree/master)
 1. Click on the "Download zip" button in the bottom right of the screen to download the code.
 1. Unzip the file and move it to a location of your choice (now referred to as ~).
 
