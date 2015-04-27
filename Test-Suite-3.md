@@ -27,9 +27,9 @@ The computer is on, connected to the internet and has a current version of Googl
 **Steps:**
 
 1. Select the index.html file in ~, double-click.
-1. Select a video from the right and left hand side of the page to put them in a showdown.
+1. Select two checkboxes corresponding to two YouTube videos.
 
 **Post Condition:**
 
-The browser displays a webpage with a 'YouTube: Celebrity Smackdown' header and two photos in the center of the page representing the videos "in the ring". There will be a horizontal, stacked bar graph displayed below the two photos indicating number of likes and dislikes. The winner of the showdown is declared at the bottom of the page.
+The browser displays a webpage with a 'YouTube: Celebrity Smackdown' header and a horizontal stacked bar chart displaying the likes and dislikes for each of the two videos. The winner of the showdown is declared at the bottom of the page.
 
